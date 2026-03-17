@@ -3,7 +3,7 @@
 <h1 align="center">Hi, I'm Aashrith 👋</h1>
 
 <p align="center">
-  <em>Full Stack Development • Systems Design • Product Development • AI/ML • DSA</em>
+  <em>Full Stack Development • Systems Design • Product Development • AI • DSA</em>
 </p>
 
 ---
