@@ -13,7 +13,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ampere207&label=Profile%20views&color=7aa2f7&style=flat-square" alt="profile views" />
   <img src="https://img.shields.io/badge/📍-Mysore,%20India-9ece6a?style=flat-square" alt="location" />
   <img src="https://img.shields.io/badge/🎓-JSSSTU-e0af68?style=flat-square" alt="JSSSTU" />
 </p>
